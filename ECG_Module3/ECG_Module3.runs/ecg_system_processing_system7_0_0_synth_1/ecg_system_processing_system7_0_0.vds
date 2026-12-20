@@ -1,0 +1,408 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 15-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 07:31:28 2026
+# Process ID         : 27064
+# Current directory  : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1
+# Command line       : vivado.exe -log ecg_system_processing_system7_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_processing_system7_0_0.tcl
+# Log file           : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/ecg_system_processing_system7_0_0.vds
+# Journal file       : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1\vivado.jou
+# Running On         : Mahadev
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16802 MB
+# Swap memory        : 8879 MB
+# Total Virtual      : 25682 MB
+# Available Virtual  : 1336 MB
+#-----------------------------------------------------------
+source ecg_system_processing_system7_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:39 ; elapsed = 00:00:28 . Memory (MB): peak = 608.754 ; gain = 301.910
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/mahad/Documents/Codex/2026-12-19/new-chat/outputs/ECG_Five_Module_IP'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+Command: synth_design -top ecg_system_processing_system7_0_0 -part xc7z020clg484-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 907.000 ; gain = 224.180 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 5888
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1506.418 ; gain = 595.059
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_processing_system7_0_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'processing_system7_v5_5_10_processing_system7' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2678]
+INFO: [Synth 8-6157] synthesizing module 'BIBUF' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2325]
+INFO: [Synth 8-6155] done synthesizing module 'BIBUF' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:2325]
+INFO: [Synth 8-6157] synthesizing module 'PS7' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:148307]
+INFO: [Synth 8-6155] done synthesizing module 'PS7' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:148307]
+INFO: [Synth 8-6155] done synthesizing module 'processing_system7_v5_5_10_processing_system7' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Synth 8-7071] port 'M_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'M_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_GP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_GP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_ACP_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_HP0_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_HP1_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_HP2_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'S_AXI_HP3_ARESETN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'DMA0_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'DMA1_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'DMA2_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7071] port 'DMA3_RSTN' of module 'processing_system7_v5_5_10_processing_system7' is unconnected for instance 'inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-7023] instance 'inst' of module 'processing_system7_v5_5_10_processing_system7' has 685 connections declared, but only 672 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:477]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_processing_system7_0_0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/synth/ecg_system_processing_system7_0_0.v:53]
+WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP0_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP0_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP1_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_GP1_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_ACP_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_ACP_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP0_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP0_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP1_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP1_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP2_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP2_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP3_ARSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port S_AXI_HP3_AWSIZE[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG3_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG2_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG1_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FCLK_CLKTRIG0_N in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[31] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[30] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[29] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[28] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[27] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[26] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[25] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[24] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[23] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[22] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[21] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[20] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[19] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[18] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[17] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[16] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[15] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[14] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[13] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[12] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[11] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[10] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[9] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[8] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_DATA[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_VALID in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port FTMD_TRACEIN_ATID[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1642.180 ; gain = 735.180 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1642.180 ; gain = 735.180 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 1642.180 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.065 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.157 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:31 ; elapsed = 00:00:36 . Memory (MB): peak = 1642.180 ; gain = 959.359 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/processing_system7_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/processing_system7_ooc.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/processing_system7_ooc.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0.xdc complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ecg_system_processing_system7_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/ecg_system_processing_system7_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1642.180 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1642.180 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.134 . Memory (MB): peak = 1642.180 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:48 ; elapsed = 00:00:51 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:48 ; elapsed = 00:00:51 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:49 ; elapsed = 00:00:53 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 1642.180 ; gain = 730.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port ENET0_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[2] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[1] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET0_GMII_RXD[0] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_COL in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_CRS in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_DV in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RX_ER in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[7] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[6] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[5] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[4] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+WARNING: [Synth 8-7129] Port ENET1_GMII_RXD[3] in module processing_system7_v5_5_10_processing_system7 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/hdl/verilog/processing_system7_v5_5_10_processing_system7.v:152]
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:00:58 . Memory (MB): peak = 1685.125 ; gain = 773.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:11 ; elapsed = 00:01:16 . Memory (MB): peak = 1987.387 ; gain = 1076.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:12 ; elapsed = 00:01:16 . Memory (MB): peak = 2007.949 ; gain = 1096.590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:12 ; elapsed = 00:01:16 . Memory (MB): peak = 2011.102 ; gain = 1099.742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |BIBUF |   130|
+|2     |BUFG  |     1|
+|3     |LUT1  |   264|
+|4     |PS7   |     1|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:53 ; elapsed = 00:01:21 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+Synthesis Optimization Complete : Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2294.852 ; gain = 1383.492
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.287 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.289 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 2294.852 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2294.852 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.124 . Memory (MB): peak = 2299.945 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.462 . Memory (MB): peak = 2299.945 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2299.945 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2299.973 ; gain = 0.027 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2299.973 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2307.617 ; gain = 7.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.082 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.084 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.075 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2307.617 ; gain = 7.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2307.617 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2307.617 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 156d8dea
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+98 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:38 ; elapsed = 00:01:47 . Memory (MB): peak = 2307.617 ; gain = 1624.805
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2307.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/ecg_system_processing_system7_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP ecg_system_processing_system7_0_0, cache-ID = 52a8930a94e4b112
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2307.617 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_processing_system7_0_0_synth_1/ecg_system_processing_system7_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ecg_system_processing_system7_0_0_utilization_synth.rpt -pb ecg_system_processing_system7_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 07:34:07 2026...

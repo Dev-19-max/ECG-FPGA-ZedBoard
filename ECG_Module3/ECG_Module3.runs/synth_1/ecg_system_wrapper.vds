@@ -1,0 +1,415 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 15-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 07:50:35 2026
+# Process ID         : 28368
+# Current directory  : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1
+# Command line       : vivado.exe -log ecg_system_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_wrapper.tcl
+# Log file           : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/ecg_system_wrapper.vds
+# Journal file       : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1\vivado.jou
+# Running On         : Mahadev
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16802 MB
+# Swap memory        : 11362 MB
+# Total Virtual      : 28165 MB
+# Available Virtual  : 5052 MB
+#-----------------------------------------------------------
+source ecg_system_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:42 ; elapsed = 00:00:37 . Memory (MB): peak = 607.152 ; gain = 299.879
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/mahad/Documents/Codex/2026-12-19/new-chat/outputs/ECG_Five_Module_IP'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+add_files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 637.684 ; gain = 21.230
+Command: synth_design -top ecg_system_wrapper -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 929.539 ; gain = 227.043 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 29640
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1525.711 ; gain = 592.180
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_wrapper' [C:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/hdl/ecg_system_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:13]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_dma_0_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_dma_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_dma_0_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_dma_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7071] port 'm_axis_mm2s_tkeep' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'ecg_system_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+WARNING: [Synth 8-7023] instance 'axi_dma_0' of module 'ecg_system_axi_dma_0_0' has 64 connections declared, but only 58 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:212]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1CJTJ3V' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1CJTJ3V' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1KT68MY' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1299]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_pc_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_pc_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1KT68MY' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1299]
+INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_1B4JS70' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1480]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_pc_1' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_pc_1' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_1' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_us_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_1' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_auto_us_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_1B4JS70' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1480]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_xbar_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_xbar_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_mem_intercon_imp_xbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_arready' does not match port width (2) of module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1028]
+WARNING: [Synth 8-689] width (64) of port connection 's_axi_rdata' does not match port width (128) of module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1045]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_rlast' does not match port width (2) of module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1046]
+WARNING: [Synth 8-689] width (2) of port connection 's_axi_rresp' does not match port width (4) of module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1048]
+WARNING: [Synth 8-689] width (1) of port connection 's_axi_rvalid' does not match port width (2) of module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1049]
+WARNING: [Synth 8-7071] port 's_axi_bid' of module 'ecg_system_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:979]
+WARNING: [Synth 8-7071] port 's_axi_rid' of module 'ecg_system_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:979]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'ecg_system_axi_mem_intercon_imp_xbar_0' has 78 connections declared, but only 76 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:979]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_smc_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_smc_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_axi_smc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'ecg_system_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:347]
+WARNING: [Synth 8-7071] port 'M00_AXI_wstrb' of module 'ecg_system_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:347]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'ecg_system_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:347]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'ecg_system_axi_smc_0' has 59 connections declared, but only 56 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:347]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_ecg_pt_chain_1_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_ecg_pt_chain_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_ecg_pt_chain_1_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_ecg_pt_chain_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_processing_system7_0_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_processing_system7_0_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE0_OUT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE1_OUT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE2_OUT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'ecg_system_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'ecg_system_processing_system7_0_0' has 113 connections declared, but only 104 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:415]
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_rst_ps7_0_100M_0' [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_rst_ps7_0_100M_0' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/.Xil/Vivado-28368-Mahadev/realtime/ecg_system_rst_ps7_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'ecg_system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:520]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'ecg_system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:520]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'ecg_system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:520]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'ecg_system_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:520]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'ecg_system_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:520]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_wrapper' (0#1) [C:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/hdl/ecg_system_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s01_couplers_imp_1B4JS70 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1480]
+WARNING: [Synth 8-7129] Port M_ARESETN in module s01_couplers_imp_1B4JS70 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1480]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_1KT68MY is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1299]
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_1KT68MY is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1299]
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1CJTJ3V is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1CJTJ3V is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1CJTJ3V is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1CJTJ3V is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:1058]
+WARNING: [Synth 8-7129] Port M00_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S00_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S00_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S01_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S01_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1661.559 ; gain = 732.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1661.559 ; gain = 732.020 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1661.559 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.628 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:28 ; elapsed = 00:00:34 . Memory (MB): peak = 1661.559 ; gain = 959.062 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.148 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0_in_context.xdc] for cell 'ecg_system_i/processing_system7_0'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0_in_context.xdc] for cell 'ecg_system_i/processing_system7_0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0/ecg_system_processing_system7_0_0_in_context.xdc complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0_in_context.xdc] for cell 'ecg_system_i/axi_dma_0'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0_in_context.xdc] for cell 'ecg_system_i/axi_dma_0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0/ecg_system_axi_dma_0_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_smc_0/ecg_system_axi_smc_0/ecg_system_axi_smc_0_in_context.xdc] for cell 'ecg_system_i/axi_smc'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_smc_0/ecg_system_axi_smc_0/ecg_system_axi_smc_0_in_context.xdc] for cell 'ecg_system_i/axi_smc'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_smc_0/ecg_system_axi_smc_0/ecg_system_axi_smc_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0_in_context.xdc] for cell 'ecg_system_i/rst_ps7_0_100M'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0_in_context.xdc] for cell 'ecg_system_i/rst_ps7_0_100M'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0/ecg_system_rst_ps7_0_100M_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/xbar'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/xbar'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s00_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s00_couplers/auto_pc'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0/ecg_system_axi_mem_intercon_imp_auto_pc_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s00_couplers/auto_us'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s00_couplers/auto_us'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0/ecg_system_axi_mem_intercon_imp_auto_us_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s01_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s01_couplers/auto_pc'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1/ecg_system_axi_mem_intercon_imp_auto_pc_1_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s01_couplers/auto_us'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_in_context.xdc] for cell 'ecg_system_i/axi_mem_intercon/s01_couplers/auto_us'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0_in_context.xdc] for cell 'ecg_system_i/ecg_pt_chain_1'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0_in_context.xdc] for cell 'ecg_system_i/ecg_pt_chain_1'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0/ecg_system_ecg_pt_chain_1_0_in_context.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/constrs_1/imports/ECG_Modules_1_to_3/ecg_clock_100mhz.xdc]
+WARNING: [Vivado 12-584] No ports matched 'aclk'. [C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/constrs_1/imports/ECG_Modules_1_to_3/ecg_clock_100mhz.xdc:1]
+Finished Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/constrs_1/imports/ECG_Modules_1_to_3/ecg_clock_100mhz.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/constrs_1/imports/ECG_Modules_1_to_3/ecg_clock_100mhz.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.460 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/constrs_1/imports/ECG_Modules_1_to_3/ecg_clock_100mhz.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/ecg_system_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.051 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.540 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.113 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1661.559 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1661.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.075 . Memory (MB): peak = 1661.559 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:00 ; elapsed = 00:01:09 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:00 ; elapsed = 00:01:09 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:02 ; elapsed = 00:01:12 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:03 ; elapsed = 00:01:12 . Memory (MB): peak = 1661.559 ; gain = 728.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port M00_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_bid[5] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_bid[4] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_bid[3] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_bid[2] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_bid[1] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_rid[5] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_rid[4] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_rid[3] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_rid[2] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port M00_AXI_rid[1] in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S00_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S00_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S01_ACLK in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+WARNING: [Synth 8-7129] Port S01_ARESETN in module ecg_system_axi_mem_intercon_0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/synth/ecg_system.v:529]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:06 ; elapsed = 00:01:16 . Memory (MB): peak = 1708.613 ; gain = 775.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:31 ; elapsed = 00:01:46 . Memory (MB): peak = 1871.750 ; gain = 938.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:31 ; elapsed = 00:01:46 . Memory (MB): peak = 1872.602 ; gain = 939.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:32 ; elapsed = 00:01:47 . Memory (MB): peak = 1882.910 ; gain = 949.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------------------+----------+
+|      |BlackBox name                             |Instances |
++------+------------------------------------------+----------+
+|1     |ecg_system_axi_dma_0_0                    |         1|
+|2     |ecg_system_axi_mem_intercon_imp_xbar_0    |         1|
+|3     |ecg_system_axi_mem_intercon_imp_auto_pc_0 |         1|
+|4     |ecg_system_axi_mem_intercon_imp_auto_us_0 |         1|
+|5     |ecg_system_axi_mem_intercon_imp_auto_pc_1 |         1|
+|6     |ecg_system_axi_mem_intercon_imp_auto_us_1 |         1|
+|7     |ecg_system_axi_smc_0                      |         1|
+|8     |ecg_system_ecg_pt_chain_1_0               |         1|
+|9     |ecg_system_processing_system7_0_0         |         1|
+|10    |ecg_system_rst_ps7_0_100M_0               |         1|
++------+------------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------------+------+
+|      |Cell                                    |Count |
++------+----------------------------------------+------+
+|1     |ecg_system_axi_dma_0                    |     1|
+|2     |ecg_system_axi_mem_intercon_imp_auto_pc |     2|
+|4     |ecg_system_axi_mem_intercon_imp_auto_us |     2|
+|6     |ecg_system_axi_mem_intercon_imp_xbar    |     1|
+|7     |ecg_system_axi_smc                      |     1|
+|8     |ecg_system_ecg_pt_chain_1               |     1|
+|9     |ecg_system_processing_system7_0         |     1|
+|10    |ecg_system_rst_ps7_0_100M               |     1|
++------+----------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 16 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:12 ; elapsed = 00:01:46 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+Synthesis Optimization Complete : Time (s): cpu = 00:01:44 ; elapsed = 00:02:00 . Memory (MB): peak = 2166.336 ; gain = 1232.805
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.254 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.254 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2166.336 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2166.336 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 2171.430 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.308 . Memory (MB): peak = 2171.430 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2171.430 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2171.434 ; gain = 0.004 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2171.434 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2178.957 ; gain = 7.523 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.056 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2178.957 ; gain = 7.523 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 2178.957 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.957 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5af8c197
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+112 Infos, 66 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:55 ; elapsed = 00:02:19 . Memory (MB): peak = 2182.922 ; gain = 1480.426
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/synth_1/ecg_system_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ecg_system_wrapper_utilization_synth.rpt -pb ecg_system_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 07:54:00 2026...

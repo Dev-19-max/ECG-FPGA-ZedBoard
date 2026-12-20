@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 07:37:03 2026
+# Process ID         : 2596
+# Current directory  : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_0_synth_1
+# Command line       : vivado.exe -log ecg_system_axi_mem_intercon_imp_auto_us_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_axi_mem_intercon_imp_auto_us_0.tcl
+# Log file           : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_0_synth_1/ecg_system_axi_mem_intercon_imp_auto_us_0.vds
+# Journal file       : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_0_synth_1\vivado.jou
+# Running On         : Mahadev
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16802 MB
+# Swap memory        : 16442 MB
+# Total Virtual      : 33245 MB
+# Available Virtual  : 4640 MB
+#-----------------------------------------------------------
+source ecg_system_axi_mem_intercon_imp_auto_us_0.tcl -notrace

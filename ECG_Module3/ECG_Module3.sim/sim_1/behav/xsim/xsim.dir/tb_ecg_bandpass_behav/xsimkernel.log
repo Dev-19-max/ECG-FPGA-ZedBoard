@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_ecg_bandpass_behav/xsimk.exe -simmode gui -wdb tb_ecg_bandpass_behav.wdb -simrunnum 0 -socket 55197
+Design successfully loaded
+Design Loading Memory Usage: 28640 KB (Peak: 28640 KB)
+Design Loading CPU Usage: 405 ms
+Simulation completed
+Simulation Memory Usage: 31776 KB (Peak: 31776 KB)
+Simulation CPU Usage: 655 ms

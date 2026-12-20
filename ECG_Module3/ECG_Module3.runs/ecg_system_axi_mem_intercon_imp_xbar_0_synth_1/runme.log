@@ -1,0 +1,563 @@
+
+*** Running vivado
+    with args -log ecg_system_axi_mem_intercon_imp_xbar_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_axi_mem_intercon_imp_xbar_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 15-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 07:34:06 2026
+# Process ID         : 25016
+# Current directory  : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1
+# Command line       : vivado.exe -log ecg_system_axi_mem_intercon_imp_xbar_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_axi_mem_intercon_imp_xbar_0.tcl
+# Log file           : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/ecg_system_axi_mem_intercon_imp_xbar_0.vds
+# Journal file       : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1\vivado.jou
+# Running On         : Mahadev
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16802 MB
+# Swap memory        : 16442 MB
+# Total Virtual      : 33245 MB
+# Available Virtual  : 4505 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.2 (64-bit)
+  **** SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+  **** IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+  **** SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+  **** Start of session at: Sun Dec 20 07:34:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ecg_system_axi_mem_intercon_imp_xbar_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:34 ; elapsed = 00:00:25 . Memory (MB): peak = 608.449 ; gain = 301.191
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/mahad/Documents/Codex/2026-12-19/new-chat/outputs/ECG_Five_Module_IP'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+Command: synth_design -top ecg_system_axi_mem_intercon_imp_xbar_0 -part xc7z020clg484-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:10 . Memory (MB): peak = 910.746 ; gain = 225.035 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13520
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1507.711 ; gain = 593.188
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_xbar_0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/synth/ecg_system_axi_mem_intercon_imp_xbar_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_axi_crossbar' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4871]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_crossbar' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_si_transactor' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_addr_decoder' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_comparator_static' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2119]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_carry_and' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_carry_and' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_comparator_static' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2119]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_addr_decoder' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6157] synthesizing module 'SRLC32E' [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:174436]
+INFO: [Synth 8-6155] done synthesizing module 'SRLC32E' (0#1) [C:/AMDDesignTools/2026.2/Vivado/scripts/rt_nanogen/data/unisim_comp.v:174436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_si_transactor' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_si_transactor__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_si_transactor__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_splitter' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4451]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_splitter' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4451]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_wdata_router' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4724]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-155] case statement is not full and has no default [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:982]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_wdata_router' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4724]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_wdata_mux' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4550]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-155] case statement is not full and has no default [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:982]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_wdata_mux' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4550]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axi_register_slice' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized2' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized2' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axi_register_slice' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_38_axi_register_slice' is unconnected for instance 'reg_slice_mi' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3116]
+INFO: [Synth 8-7023] instance 'reg_slice_mi' of module 'axi_register_slice_v2_1_38_axi_register_slice' has 93 connections declared, but only 92 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3116]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized2' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_addr_decoder__parameterized2' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized2' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_ndeep_srl__parameterized2' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1129]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_srl_fifo__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:694]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_wdata_mux__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4550]
+INFO: [Synth 8-6157] synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-155] case statement is not full and has no default [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:982]
+INFO: [Synth 8-6155] done synthesizing module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:884]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_wdata_mux__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4550]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_38_axi_register_slice' is unconnected for instance 'reg_slice_mi' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3116]
+INFO: [Synth 8-7023] instance 'reg_slice_mi' of module 'axi_register_slice_v2_1_38_axi_register_slice' has 93 connections declared, but only 92 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3116]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_decerr_slave' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3493]
+INFO: [Synth 8-155] case statement is not full and has no default [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3626]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_decerr_slave' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3493]
+INFO: [Synth 8-6157] synthesizing module 'axi_crossbar_v2_1_41_addr_arbiter' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:420]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized2' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized2' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized3' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_mux_enc__parameterized3' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:2436]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_addr_arbiter' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:420]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_crossbar' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-6155] done synthesizing module 'axi_crossbar_v2_1_41_axi_crossbar' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4871]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_xbar_0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/synth/ecg_system_axi_mem_intercon_imp_xbar_0.v:53]
+INFO: [Synth 8-6014] Unused sequential element areset_d1_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:747]
+INFO: [Synth 8-6014] Unused sequential element S_READY_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:786]
+INFO: [Synth 8-6014] Unused sequential element gen_single_thread.gen_debug_r_single_thread.debug_r_beat_cnt_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4184]
+INFO: [Synth 8-6014] Unused sequential element gen_single_thread.active_id_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4142]
+INFO: [Synth 8-6014] Unused sequential element gen_single_thread.gen_debug_r_single_thread.debug_r_beat_cnt_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4184]
+INFO: [Synth 8-6014] Unused sequential element gen_single_thread.active_id_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:4142]
+INFO: [Synth 8-6014] Unused sequential element areset_d1_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:747]
+INFO: [Synth 8-6014] Unused sequential element S_READY_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:786]
+INFO: [Synth 8-6014] Unused sequential element s_ready_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1034]
+INFO: [Synth 8-6014] Unused sequential element areset_d1_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:747]
+INFO: [Synth 8-6014] Unused sequential element S_READY_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:786]
+INFO: [Synth 8-6014] Unused sequential element s_ready_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/e33c/hdl/axi_data_fifo_v2_1_rfs.v:1034]
+INFO: [Synth 8-6014] Unused sequential element gen_master_slots[0].gen_mi_write.gen_debug_w.debug_w_beat_cnt_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2991]
+INFO: [Synth 8-6014] Unused sequential element gen_master_slots[1].gen_mi_write.gen_debug_w.debug_w_beat_cnt_i_reg was removed.  [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2991]
+INFO: [Synth 8-7129] Port ACLK in module axi_register_slice_v2_1_38_axic_register_slice is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port ARESET in module axi_register_slice_v2_1_38_axic_register_slice is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port ACLK in module axi_register_slice_v2_1_38_axic_register_slice__parameterized0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port ARESET in module axi_register_slice_v2_1_38_axic_register_slice__parameterized0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port m_axi_buser[0] in module axi_infrastructure_v1_1_0_vector2axi is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-7129] Port m_axi_ruser[0] in module axi_infrastructure_v1_1_0_vector2axi is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-7129] Port s_axi_awregion[3] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[2] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[1] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awuser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_wuser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[3] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[2] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[1] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_aruser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port aclk2x in module axi_register_slice_v2_1_38_axi_register_slice is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-7129] Port ADDR[1] in module axi_crossbar_v2_1_41_addr_decoder is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-7129] Port ADDR[0] in module axi_crossbar_v2_1_41_addr_decoder is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:790]
+INFO: [Synth 8-7129] Port S_ABURST[1] in module axi_crossbar_v2_1_41_si_transactor__parameterized0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-7129] Port S_ABURST[0] in module axi_crossbar_v2_1_41_si_transactor__parameterized0 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-7129] Port S_ABURST[1] in module axi_crossbar_v2_1_41_si_transactor is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-7129] Port S_ABURST[0] in module axi_crossbar_v2_1_41_si_transactor is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:3791]
+INFO: [Synth 8-7129] Port S_AXI_AWID[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWID[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[31] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[30] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[29] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[28] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[27] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[26] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[25] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[24] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[23] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[22] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[21] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[20] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[19] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[18] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[17] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[16] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[15] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[14] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[13] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[12] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[11] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[10] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[9] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[8] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[7] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[6] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[5] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[4] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[3] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[7] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[6] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[5] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[4] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[3] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLEN[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWSIZE[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWSIZE[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWSIZE[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWBURST[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWBURST[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLOCK[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWLOCK[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWCACHE[3] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWCACHE[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWCACHE[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWCACHE[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWQOS[3] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWQOS[2] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWQOS[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWQOS[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWUSER[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_AWVALID[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WID[1] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WID[0] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[63] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[62] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[61] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[60] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[59] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[58] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[57] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[56] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[55] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[54] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[53] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Synth 8-7129] Port S_AXI_WDATA[52] in module axi_crossbar_v2_1_41_crossbar is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0fc7/hdl/axi_crossbar_v2_1_rfs.v:2232]
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:41 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:37 ; elapsed = 00:00:41 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:38 ; elapsed = 00:00:42 . Memory (MB): peak = 1781.590 ; gain = 870.844 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:38 ; elapsed = 00:00:42 . Memory (MB): peak = 1781.590 ; gain = 870.844 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 1781.590 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.153 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:43 ; elapsed = 00:00:52 . Memory (MB): peak = 1781.590 ; gain = 1095.879 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.099 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_ooc.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_xbar_0/ecg_system_axi_mem_intercon_imp_xbar_0_ooc.xdc complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.639 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.648 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.971 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1781.590 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1781.590 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.498 . Memory (MB): peak = 1781.590 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized1'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_axi.write_cs_reg' in module 'axi_crossbar_v2_1_41_decerr_slave'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                              100 |                               10
+                     ONE |                              010 |                               11
+                     TWO |                              001 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                              100 |                               10
+                     ONE |                              010 |                               11
+                     TWO |                              001 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ZERO |                              100 |                               10
+                     ONE |                              010 |                               11
+                     TWO |                              001 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'axi_data_fifo_v2_1_38_axic_reg_srl_fifo__parameterized1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+            P_WRITE_IDLE |                              001 |                               00
+            P_WRITE_DATA |                              010 |                               01
+            P_WRITE_RESP |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_axi.write_cs_reg' using encoding 'one-hot' in module 'axi_crossbar_v2_1_41_decerr_slave'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:04 ; elapsed = 00:01:09 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    8 Bit       Adders := 3     
+	   2 Input    5 Bit       Adders := 4     
+	   2 Input    4 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 3     
+	   2 Input    2 Bit       Adders := 3     
+	   2 Input    1 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 7     
++---Registers : 
+	               68 Bit    Registers := 4     
+	               64 Bit    Registers := 2     
+	                8 Bit    Registers := 7     
+	                5 Bit    Registers := 4     
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 4     
+	                2 Bit    Registers := 20    
+	                1 Bit    Registers := 39    
++---Muxes : 
+	   2 Input   68 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 10    
+	   2 Input    2 Bit        Muxes := 17    
+	   2 Input    1 Bit        Muxes := 48    
+	   3 Input    1 Bit        Muxes := 17    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:12 ; elapsed = 00:01:17 . Memory (MB): peak = 1781.590 ; gain = 867.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:29 ; elapsed = 00:01:35 . Memory (MB): peak = 1896.289 ; gain = 981.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:33 ; elapsed = 00:01:39 . Memory (MB): peak = 1949.359 ; gain = 1034.836
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:33 ; elapsed = 00:01:40 . Memory (MB): peak = 1950.062 ; gain = 1035.539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |LUT1    |     8|
+|2     |LUT2    |   203|
+|3     |LUT3    |   104|
+|4     |LUT4    |    31|
+|5     |LUT5    |    51|
+|6     |LUT6    |    53|
+|7     |SRLC32E |     3|
+|8     |FDRE    |   331|
+|9     |FDSE    |    17|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:01 ; elapsed = 00:01:45 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+Synthesis Optimization Complete : Time (s): cpu = 00:01:45 ; elapsed = 00:01:52 . Memory (MB): peak = 2205.391 ; gain = 1290.867
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.239 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.241 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2205.391 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2205.391 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.146 . Memory (MB): peak = 2210.484 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.430 . Memory (MB): peak = 2210.484 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2210.484 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2210.520 ; gain = 0.035 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2210.520 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2218.156 ; gain = 7.637 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.107 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.125 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2218.156 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.082 . Memory (MB): peak = 2218.195 ; gain = 0.039 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2218.195 ; gain = 7.676 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2218.195 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2218.195 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5472e9d
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+281 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:58 ; elapsed = 00:02:10 . Memory (MB): peak = 2218.195 ; gain = 1532.484
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2218.195 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/ecg_system_axi_mem_intercon_imp_xbar_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP ecg_system_axi_mem_intercon_imp_xbar_0, cache-ID = cd883d688dcb7b5e
+INFO: [Coretcl 2-1174] Renamed 24 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2218.195 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_xbar_0_synth_1/ecg_system_axi_mem_intercon_imp_xbar_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ecg_system_axi_mem_intercon_imp_xbar_0_utilization_synth.rpt -pb ecg_system_axi_mem_intercon_imp_xbar_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 07:37:04 2026...

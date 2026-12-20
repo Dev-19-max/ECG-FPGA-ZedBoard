@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_ecg_pt_chain_behav/xsimk.exe -simmode gui -wdb tb_ecg_pt_chain_behav.wdb -simrunnum 0 -socket 65382
+Design successfully loaded
+Design Loading Memory Usage: 28636 KB (Peak: 28636 KB)
+Design Loading CPU Usage: 374 ms
+Simulation completed
+Simulation Memory Usage: 31896 KB (Peak: 31896 KB)
+Simulation CPU Usage: 718 ms

@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+PASS: 6000 samples match the golden model
+$finish called at time : 96715 ns : File "C:/Users/mahad/ECG_Module3/ECG_Module3.srcs/sim_1/imports/ECG_Modules_1_to_3/tb_ecg_bandpass.v" Line 12070

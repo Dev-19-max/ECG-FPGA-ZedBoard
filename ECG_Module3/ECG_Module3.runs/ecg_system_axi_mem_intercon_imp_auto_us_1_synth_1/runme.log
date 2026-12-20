@@ -1,0 +1,428 @@
+
+*** Running vivado
+    with args -log ecg_system_axi_mem_intercon_imp_auto_us_1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_axi_mem_intercon_imp_auto_us_1.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 15-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Sun Dec 20 07:35:13 2026
+# Process ID         : 26368
+# Current directory  : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1
+# Command line       : vivado.exe -log ecg_system_axi_mem_intercon_imp_auto_us_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ecg_system_axi_mem_intercon_imp_auto_us_1.tcl
+# Log file           : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/ecg_system_axi_mem_intercon_imp_auto_us_1.vds
+# Journal file       : C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1\vivado.jou
+# Running On         : Mahadev
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16802 MB
+# Swap memory        : 16442 MB
+# Total Virtual      : 33245 MB
+# Available Virtual  : 6326 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.2 (64-bit)
+  **** SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+  **** IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+  **** SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+  **** Start of session at: Sun Dec 20 07:35:13 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ecg_system_axi_mem_intercon_imp_auto_us_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:32 ; elapsed = 00:00:22 . Memory (MB): peak = 609.094 ; gain = 301.125
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/mahad/Documents/Codex/2026-12-19/new-chat/outputs/ECG_Five_Module_IP'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.2/Vivado/data/ip'.
+Command: synth_design -top ecg_system_axi_mem_intercon_imp_auto_us_1 -part xc7z020clg484-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 903.676 ; gain = 226.277 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25292
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1500.562 ; gain = 593.535
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/synth/ecg_system_axi_mem_intercon_imp_auto_us_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_39_top' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:14527]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_39_axi_upsizer' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_39_w_upsizer' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:5552]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_39_w_upsizer' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:5552]
+INFO: [Synth 8-6157] synthesizing module 'axi_dwidth_converter_v2_1_39_a_upsizer' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:3594]
+INFO: [Synth 8-6157] synthesizing module 'generic_baseblocks_v2_1_2_command_fifo' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:648]
+INFO: [Synth 8-6155] done synthesizing module 'generic_baseblocks_v2_1_2_command_fifo' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0c28/hdl/generic_baseblocks_v2_1_rfs.v:648]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_39_a_upsizer' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:3594]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axi_register_slice' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-6157] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6155] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized0' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized0' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized1' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized2' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized2' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6157] synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized3' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axic_register_slice__parameterized3' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-6155] done synthesizing module 'axi_register_slice_v2_1_38_axi_register_slice' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-7071] port 'aclk2x' of module 'axi_register_slice_v2_1_38_axi_register_slice' is unconnected for instance 'si_register_slice_inst' [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:13216]
+INFO: [Synth 8-7023] instance 'si_register_slice_inst' of module 'axi_register_slice_v2_1_38_axi_register_slice' has 93 connections declared, but only 92 given [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:13216]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_39_axi_upsizer' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-6155] done synthesizing module 'axi_dwidth_converter_v2_1_39_top' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:14527]
+INFO: [Synth 8-6155] done synthesizing module 'ecg_system_axi_mem_intercon_imp_auto_us_1' (0#1) [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/synth/ecg_system_axi_mem_intercon_imp_auto_us_1.v:53]
+INFO: [Synth 8-3848] Net m_axi_rready in module/entity axi_dwidth_converter_v2_1_39_axi_upsizer does not have driver. [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:13013]
+INFO: [Synth 8-7129] Port ACLK in module axi_register_slice_v2_1_38_axic_register_slice__parameterized2 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port ARESET in module axi_register_slice_v2_1_38_axic_register_slice__parameterized2 is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:1492]
+INFO: [Synth 8-7129] Port m_axi_buser[0] in module axi_infrastructure_v1_1_0_vector2axi is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-7129] Port m_axi_ruser[0] in module axi_infrastructure_v1_1_0_vector2axi is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:473]
+INFO: [Synth 8-7129] Port s_axi_awregion[3] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[2] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[1] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awregion[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_awuser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_wuser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[3] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[2] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[1] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_arregion[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port s_axi_aruser[0] in module axi_infrastructure_v1_1_0_axi2vector is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v:59]
+INFO: [Synth 8-7129] Port aclk2x in module axi_register_slice_v2_1_38_axi_register_slice is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0f5b/hdl/axi_register_slice_v2_1_rfs.v:3721]
+INFO: [Synth 8-7129] Port cmd_id_ready in module axi_dwidth_converter_v2_1_39_a_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:3594]
+INFO: [Synth 8-7129] Port S_AXI_AID[0] in module axi_dwidth_converter_v2_1_39_a_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:3594]
+INFO: [Synth 8-7129] Port m_axi_rready in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_awlen[7] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_awlen[6] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_awlen[5] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_awlen[4] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_arlen[7] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_arlen[6] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_arlen[5] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_arlen[4] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_rready in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_aresetn in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_aclk in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_arready in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[63] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[62] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[61] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[60] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[59] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[58] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[57] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[56] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[55] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[54] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[53] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[52] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[51] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[50] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[49] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[48] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[47] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[46] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[45] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[44] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[43] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[42] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[41] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[40] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[39] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[38] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[37] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[36] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[35] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[34] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[33] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[32] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[31] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[30] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[29] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[28] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[27] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[26] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[25] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[24] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[23] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[22] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[21] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[20] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[19] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[18] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[17] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[16] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[15] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[14] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[13] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[12] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[11] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[10] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[9] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[8] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[7] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[6] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[5] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[4] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[3] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[2] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[1] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rdata[0] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rresp[1] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rresp[0] in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rlast in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port m_axi_rvalid in module axi_dwidth_converter_v2_1_39_axi_upsizer is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:12874]
+INFO: [Synth 8-7129] Port s_axi_awregion[3] in module axi_dwidth_converter_v2_1_39_top is either unconnected or has no load [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/0ce6/hdl/axi_dwidth_converter_v2_1_sim_rfs.v:14527]
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 1776.207 ; gain = 872.531 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 1776.207 ; gain = 872.531 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1776.207 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.090 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:42 ; elapsed = 00:00:49 . Memory (MB): peak = 1776.207 ; gain = 1098.809 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_ooc.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/mahad/ECG_Module3/ECG_Module3.gen/sources_1/bd/ecg_system/ip/ecg_system_axi_mem_intercon_imp_auto_us_1/ecg_system_axi_mem_intercon_imp_auto_us_1_ooc.xdc complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.666 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.672 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.934 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1776.207 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.207 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.495 . Memory (MB): peak = 1776.207 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:00 ; elapsed = 00:01:05 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:00 ; elapsed = 00:01:05 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:00 ; elapsed = 00:01:05 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:10 ; elapsed = 00:01:15 . Memory (MB): peak = 1776.207 ; gain = 869.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:26 ; elapsed = 00:01:31 . Memory (MB): peak = 1876.023 ; gain = 968.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:27 ; elapsed = 00:01:33 . Memory (MB): peak = 1902.305 ; gain = 995.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:27 ; elapsed = 00:01:33 . Memory (MB): peak = 1902.902 ; gain = 995.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |LUT1    |     2|
+|2     |LUT2    |    11|
+|3     |LUT3    |    27|
+|4     |LUT4    |    16|
+|5     |LUT5    |   108|
+|6     |LUT6    |    68|
+|7     |SRLC32E |    24|
+|8     |FDRE    |   252|
+|9     |FDSE    |     2|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:37 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:55 ; elapsed = 00:01:37 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+Synthesis Optimization Complete : Time (s): cpu = 00:01:38 ; elapsed = 00:01:44 . Memory (MB): peak = 2172.113 ; gain = 1265.086
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 2172.113 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.261 . Memory (MB): peak = 2181.227 ; gain = 9.113 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.263 . Memory (MB): peak = 2181.227 ; gain = 9.113 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2181.227 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.080 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.375 . Memory (MB): peak = 2181.227 ; gain = 9.113 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.227 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2184.875 ; gain = 3.648 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.091 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.077 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2184.875 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.076 . Memory (MB): peak = 2184.879 ; gain = 0.004 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2184.879 ; gain = 3.652 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2184.879 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2184.879 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 103fa986
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+202 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:49 ; elapsed = 00:02:00 . Memory (MB): peak = 2184.879 ; gain = 1507.488
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2184.879 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/ecg_system_axi_mem_intercon_imp_auto_us_1.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP ecg_system_axi_mem_intercon_imp_auto_us_1, cache-ID = 07e3299652425f4e
+INFO: [Coretcl 2-1174] Renamed 7 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2184.879 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahad/ECG_Module3/ECG_Module3.runs/ecg_system_axi_mem_intercon_imp_auto_us_1_synth_1/ecg_system_axi_mem_intercon_imp_auto_us_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ecg_system_axi_mem_intercon_imp_auto_us_1_utilization_synth.rpt -pb ecg_system_axi_mem_intercon_imp_auto_us_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 07:37:54 2026...

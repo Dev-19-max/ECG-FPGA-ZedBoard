@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "../../../../ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/c730/hdl" --include "../../../../ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ac2f/hdl" --include "../../../../ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/aa83/hdl/verilog" --include "../../../../ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/20f0/hdl/verilog" --include "../../../../ECG_Module3.gen/sources_1/bd/ecg_system/ipshared/ec67/hdl" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" \
+"../../../../ECG_Module3.srcs/sources_1/imports/ECG_Modules_1_to_3/ecg_bandpass.v" \
+"../../../../ECG_Module3.srcs/sim_1/imports/ECG_Modules_1_to_3/tb_ecg_bandpass.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
